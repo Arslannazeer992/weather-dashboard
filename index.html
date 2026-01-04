@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Dashboard | Arslan Nazeer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="top">
+    <h1>🌤️ Weather Dashboard</h1>
+    <p class="sub">Search any city and get live weather (Open-Meteo API)</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <form id="searchForm" class="search">
+        <input id="cityInput" type="text" placeholder="Enter city (e.g., Lahore, Islamabad, Karachi)" required />
+        <button type="submit">Search</button>
+      </form>
+      <div id="status" class="status"></div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 id="placeTitle">—</h2>
+        <p id="meta" class="muted">—</p>
+      </div>
+
+      <div class="card">
+        <h3>Now</h3>
+        <div class="big" id="tempNow">—</div>
+        <div class="row">
+          <div><span class="muted">Wind:</span> <span id="windNow">—</span></div>
+          <div><span class="muted">Humidity:</span> <span id="humNow">—</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Next 5 Days</h3>
+        <div id="forecast" class="forecast">—</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Recent Searches</h3>
+      <div id="recent" class="recent">—</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made by <strong>Arslan Nazeer</strong> • <a href="mailto:nazeerarsalan445@gmail.com">nazeerarsalan445@gmail.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
